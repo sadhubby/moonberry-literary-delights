@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            width: 1080px;
+            height: 1080px;
+            background-color: #F4F1EA;
+            background-image: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.8) 0%, rgba(0,0,0,0.04) 100%);
+            color: #2C2A29;
+            font-family: 'Lora', serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 80px;
+            position: relative;
+        }
+        body::before {
+            content: "";
+            position: absolute;
+            top: 35px; left: 35px; right: 35px; bottom: 35px;
+            border: 2px solid rgba(44, 42, 41, 0.12);
+            pointer-events: none;
+        }
+        .header {
+            font-family: 'Lora', serif;
+            font-size: 22px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #7D756D;
+        }
+        .footer {
+            font-size: 20px;
+            color: #7D756D;
+            display: flex;
+            justify-content: space-between;
+            font-family: 'Lora', serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">{% block header %}Reading Journal{% endblock %}</div>
+    <div class="content" style="display: flex; flex-direction: column; gap: 24px; flex: 1; justify-content: center; margin-top: 20px; margin-bottom: 20px;">
+        {% block content %}{% endblock %}
+    </div>
+    <div class="footer">
+        <span>@edgduringdark</span>
+        <span>{% block slide_num %}1/8{% endblock %}</span>
+    </div>
+</body>
+</html>
