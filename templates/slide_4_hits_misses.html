@@ -1,23 +1,14 @@
 {% extends "base.html" %}
-{% block header %}Reflections{% endblock %}
 {% block slide_num %}4 / 8{% endblock %}
 {% block content %}
-<div style="display: flex; gap: 40px; height: 100%;">
-    <div style="flex: 1; background: rgba(255,255,255,0.6); padding: 30px; border-radius: 8px; border-top: 6px solid #4A7C59; border: 1px solid rgba(0,0,0,0.06);">
-        <h3 style="font-size: 32px; color: #4A7C59; font-family: 'Playfair Display', serif; margin-bottom: 16px;">Loved</h3>
-        <ul style="padding-left: 20px; display: flex; flex-direction: column; gap: 12px;">
-            {% for item in loved %}
-            <li style="font-size: 24px; color: #3A3532; line-height: 1.4;">{{ item }}</li>
-            {% endfor %}
-        </ul>
+<div style="display: flex; gap: 40px; height: 100%; align-items: stretch;">
+    <div style="flex: 1; display: flex; flex-direction: column; background: rgba(255,255,255,0.6); padding: 35px; border-radius: 8px; border-top: 6px solid #4A7C59; border: 1px solid rgba(0,0,0,0.06);">
+        <h3 style="font-size: 36px; color: #4A7C59; margin-bottom: 16px;">Loved</h3>
+        <p style="font-size: 24px; color: #3A3532; line-height: 1.5; font-family: 'Lora', serif; white-space: pre-line;">{{ loved }}</p>
     </div>
-    <div style="flex: 1; background: rgba(255,255,255,0.6); padding: 30px; border-radius: 8px; border-top: 6px solid #A84232; border: 1px solid rgba(0,0,0,0.06);">
-        <h3 style="font-size: 32px; color: #A84232; font-family: 'Playfair Display', serif; margin-bottom: 16px;">Meh</h3>
-        <ul style="padding-left: 20px; display: flex; flex-direction: column; gap: 12px;">
-            {% for item in meh %}
-            <li style="font-size: 24px; color: #3A3532; line-height: 1.4;">{{ item }}</li>
-            {% endfor %}
-        </ul>
+    <div style="flex: 1; display: flex; flex-direction: column; background: rgba(255,255,255,0.6); padding: 35px; border-radius: 8px; border-top: 6px solid #A84232; border: 1px solid rgba(0,0,0,0.06);">
+        <h3 style="font-size: 36px; color: #A84232; margin-bottom: 16px;">Meh</h3>
+        <p style="font-size: 24px; color: #3A3532; line-height: 1.5; font-family: 'Lora', serif; white-space: pre-line;">{{ meh }}</p>
     </div>
 </div>
 {% endblock %}
